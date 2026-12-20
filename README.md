@@ -48,8 +48,10 @@ Entries marked **(ours)** are built by the maintainers of this list.
 
 ## Community
 
-Nothing here yet. Built something for Rattle, wrote a contract template,
-or published a proof? Contributions welcome, see
+- [ratio](https://github.com/xuckless/ratio) - Experimental async I/O runtime with stackless tasks on work-stealing workers over a C io_uring, kqueue and IOCP driver, with its task and op lifecycles proved and parts of its scheduler not yet proved free of panics.
+
+Built something for Rattle, wrote a contract template, or published a
+proof? Contributions welcome, see
 [CONTRIBUTING.md](CONTRIBUTING.md) or open a resource suggestion issue.
 
 ## Licence
